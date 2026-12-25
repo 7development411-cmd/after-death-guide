@@ -1,0 +1,9 @@
+{
+  "name": "사후 행정 정리",
+  "short_name": "사후행정정리",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#F4F5F6",
+  "theme_color": "#24303B",
+  "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }]
+}
