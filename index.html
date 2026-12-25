@@ -1,0 +1,1082 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>사후 행정 정리</title>
+<meta name="description" content="부모님·배우자·가족 사망 후 놓치기 쉬운 법정 기한(1개월 사망신고·3개월 상속포기·6개월 상속세·2년 안심상속) D-Day 자동 계산과 안심상속 제외 항목(휴대폰·구독·SNS) 체크리스트. 무료·비로그인·광고 없음.">
+<meta property="og:title" content="사후 행정 정리 — 무료 법정 기한·체크리스트">
+<meta property="og:description" content="날짜 하나만 고르면 법정 기한 D-Day 계산, 상황별 필터(부동산·전월세·차량·사업자·빚·해외), 실전 함정 팁까지 한 화면에.">
+<meta property="og:type" content="website">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'0%200%20512%20512'%3E%3Crect%20width%3D'512'%20height%3D'512'%20fill%3D'%2324303B'%2F%3E%3Ccircle%20cx%3D'256'%20cy%3D'256'%20r%3D'172'%20fill%3D'%23FAF8F3'%2F%3E%3Cg%20transform%3D'translate(256%20256)%20scale(0.92)%20translate(-256%20-258)'%3E%3Cpath%20d%3D'M204%20400%20C216%20366%20236%20330%20256%20296%20C282%20264%20310%20232%20312%20206%20C314%20172%20288%20146%20256%20146%20C224%20146%20198%20172%20200%20206%20C202%20232%20230%20264%20256%20296%20C276%20330%20296%20366%20308%20400'%20fill%3D'none'%20stroke%3D'%2316191E'%20stroke-width%3D'34'%20stroke-linecap%3D'round'%20stroke-linejoin%3D'round'%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
+<link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+<meta name="theme-color" content="#24303B">
+<style>
+:root{
+  --bg:#F4F5F6; --card:#FFFFFF; --soft:#ECEEF0;
+  --text:#191B1F; --muted:#5D636D; --line:#E1E4E8;
+  --hero1:#24303B; --hero2:#3A4B5C;
+  --accent:#2F4858; --accent-text:#FFFFFF; --accent-soft:#E6EEF3;
+  --warn:#9A3412; --warn-bg:#FFF2EA; --warn-line:#F6CBB4;
+  --tip:#1E4E68; --tip-bg:#EBF4F9;
+  --done:#1C6B4D; --done-bg:#E7F5EE;
+  --over:#B91C1C; --over-bg:#FEE2E2;
+  --r:18px;
+}
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#101215; --card:#191C21; --soft:#23272E;
+    --text:#F3F4F6; --muted:#A1A8B3; --line:#2A2F38;
+    --hero1:#1A232C; --hero2:#2B3947;
+    --accent:#95B8CF; --accent-text:#0E151C; --accent-soft:rgba(149,184,207,.15);
+    --warn:#FDBA74; --warn-bg:rgba(251,146,60,.12); --warn-line:rgba(251,146,60,.32);
+    --tip:#93C5FD; --tip-bg:rgba(59,130,246,.13);
+    --done:#6EE7B7; --done-bg:rgba(52,211,153,.13);
+    --over:#FCA5A5; --over-bg:rgba(248,113,113,.16);
+  }
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:Pretendard,-apple-system,BlinkMacSystemFont,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.hero{background:linear-gradient(135deg,var(--hero1),var(--hero2));color:#fff;padding:22px 18px 20px}
+.hero-in{max-width:740px;margin:0 auto}
+.hero-badge{display:inline-block;font-size:11.5px;font-weight:700;padding:4px 9px;border-radius:999px;background:rgba(255,255,255,.14);color:rgba(255,255,255,.92);margin-bottom:10px}
+.hero-title-row{display:flex;align-items:center;gap:10px;margin:0 0 6px}
+.hero-ribbon{width:30px;height:30px;border-radius:9px;background:rgba(255,255,255,.94);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hero-ribbon svg{width:19px;height:19px;display:block}
+.hero h1{font-size:25px;letter-spacing:-.025em;margin:0;font-weight:800}
+.hero p{font-size:13.5px;line-height:1.5;margin:0;color:rgba(255,255,255,.84)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.stat{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:10px 10px 9px;min-width:0}
+.stat b{display:block;font-size:16px;font-weight:800;letter-spacing:-.02em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.stat span{display:block;font-size:11px;color:rgba(255,255,255,.76);margin-top:2px}
+.wrap{max-width:740px;margin:0 auto;padding:14px 16px calc(44px + env(safe-area-inset-bottom))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin-bottom:12px;overflow:hidden}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;min-width:0}
+label.date-lbl{font-size:13px;font-weight:700;color:var(--muted);display:block;margin-bottom:7px}
+.sec-lbl{font-size:12.5px;font-weight:700;color:var(--muted);display:block;margin:13px 0 7px}
+.date-btn{position:relative;display:flex;align-items:center;justify-content:space-between;width:100%;min-height:48px;border:1px solid var(--line);border-radius:13px;background:var(--bg);color:var(--text);padding:0 14px;font-size:16px;font-weight:700;cursor:pointer;overflow:hidden}
+.date-btn.empty{color:var(--muted);font-weight:500}
+.date-btn .cal-ic{font-size:17px;line-height:1;opacity:.88}
+.date-btn input[type=date]{position:absolute;inset:0;width:100%;height:100%;opacity:0;border:0;margin:0;padding:0;cursor:pointer;-webkit-appearance:none;appearance:none}
+.hint{font-size:12px;color:var(--muted);margin:8px 2px 0;line-height:1.45}
+.privacy-note{margin:10px 0 0;padding:8px 10px;border-radius:10px;background:var(--soft);color:var(--muted);font-size:12px;line-height:1.5}
+.abroad-hint{display:none;margin:10px 2px 0;padding:8px 10px;border-radius:10px;background:var(--accent-soft);color:var(--accent);font-size:12px;line-height:1.45;font-weight:600}
+.abroad-hint.on{display:block}
+.chip-grid{display:flex;flex-wrap:wrap;gap:6px}
+.opt-chip{min-height:44px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--bg);color:var(--muted);font-size:12.5px;font-weight:700;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:4px}
+.opt-chip.on{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.prog-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:7px}
+.prog-head strong{font-size:18px;letter-spacing:-.02em}
+.prog-head span{font-size:13px;color:var(--muted);font-weight:600}
+.bar{height:8px;background:var(--soft);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--accent);width:0;transition:width .25s ease}
+.quick-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
+@media (max-width:420px){.quick-grid{grid-template-columns:1fr 1fr}.quick-grid .qbtn.primary{grid-column:1 / -1}}
+.qbtn{display:flex;align-items:center;justify-content:center;gap:6px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);font-size:13px;font-weight:700;text-decoration:none;cursor:pointer;padding:0 10px;font-family:inherit}
+.qbtn.primary{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+.qbtn:active{transform:scale(.98)}
+.summary-box{display:none;margin-top:10px}
+.summary-box.on{display:block}
+.summary-box textarea{width:100%;min-height:130px;border:1px solid var(--line);border-radius:12px;background:var(--bg);color:var(--text);padding:10px 12px;font-size:13px;line-height:1.5;font-family:inherit;resize:vertical}
+.warn-box{background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);border-radius:var(--r);padding:13px 15px;font-size:13px;line-height:1.55;margin-bottom:12px}
+.warn-box summary{font-weight:800;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.warn-box summary::-webkit-details-marker{display:none}
+.warn-box ul{margin:9px 0 0;padding-left:18px}
+.warn-box li{margin-bottom:4px}
+.inline-bar{display:flex;gap:6px;margin-top:10px;flex-wrap:wrap;align-items:center}
+.inline-bar input{flex:1;min-width:140px;min-height:44px;border:1px solid var(--line);border-radius:11px;background:var(--bg);color:var(--text);padding:0 11px;font-size:14px;font-family:inherit}
+.inline-btn{min-height:44px;border:none;border-radius:11px;background:var(--accent);color:var(--accent-text);font-weight:700;font-size:13px;padding:0 14px;cursor:pointer;font-family:inherit}
+.fam-chip{font-size:12px;background:var(--soft);color:var(--text);padding:3px 6px 3px 10px;border-radius:999px;display:inline-flex;gap:4px;align-items:center;font-weight:600;min-height:36px}
+.fam-chip button{border:none;background:none;color:var(--muted);cursor:pointer;padding:0;font-size:16px;line-height:1;min-width:30px;min-height:30px;display:inline-flex;align-items:center;justify-content:center}
+.tabs{display:flex;gap:6px;margin:14px 0 10px}
+.tab{flex:1;min-height:44px;border:1px solid var(--line);border-radius:11px;background:var(--card);color:var(--muted);font-size:12.5px;font-weight:700;cursor:pointer;padding:0 6px;font-family:inherit}
+.tab.on{background:var(--accent);color:var(--accent-text);border-color:var(--accent)}
+.group-h{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:18px 2px 8px;flex-wrap:wrap}
+.group-h h2{font-size:15.5px;margin:0;letter-spacing:-.01em}
+.due{font-size:12px;font-weight:700;color:var(--accent);background:var(--accent-soft);padding:4px 9px;border-radius:999px;white-space:nowrap}
+.due.urgent{color:var(--warn);background:var(--warn-bg)}
+.due.over{color:var(--over);background:var(--over-bg)}
+.known-fold{margin-top:10px;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:0 12px}
+.known-fold summary{cursor:pointer;list-style:none;font-size:12.5px;font-weight:700;color:var(--accent);display:flex;justify-content:space-between;align-items:center;min-height:44px}
+.known-fold summary::-webkit-details-marker{display:none}
+.known-fold summary::after{content:'▾'}
+.known-fold[open] summary::after{content:'▴'}
+.known-fold .date-btn{min-height:44px;font-size:15px;background:var(--card)}
+.next-card{background:var(--accent-soft);border:1px solid var(--accent);border-radius:15px;padding:12px 14px;margin-bottom:10px}
+.next-kicker{display:block;font-size:11.5px;font-weight:800;color:var(--accent)}
+.next-title{font-size:15.5px;font-weight:800;line-height:1.35;margin-top:3px}
+.next-meta{font-size:12px;color:var(--muted);margin-top:4px;line-height:1.45}
+.next-go{margin-top:9px;min-height:44px;border:none;border-radius:10px;background:var(--accent);color:var(--accent-text);font-weight:700;font-size:12.5px;padding:0 13px;cursor:pointer;font-family:inherit}
+.prep-row{display:flex;flex-direction:column;gap:2px;padding:9px 0;border-bottom:1px solid var(--line);font-size:12.5px;line-height:1.5}
+.prep-row:last-of-type{border-bottom:none}
+.prep-row b{color:var(--text);font-size:13px}
+.prep-row span{color:var(--muted)}
+.item{background:var(--card);border:1px solid var(--line);border-radius:15px;padding:13px 14px;margin-bottom:8px;transition:background .15s,border-color .15s,opacity .15s}
+.item-top{display:flex;gap:11px;align-items:flex-start;cursor:pointer}
+.chk{width:23px;height:23px;min-width:23px;border-radius:7px;border:2px solid var(--muted);display:flex;align-items:center;justify-content:center;margin-top:1px;font-size:13px;font-weight:800;color:transparent;background:transparent}
+.item-body{flex:1;min-width:0}
+.item-t{font-size:15px;font-weight:700;line-height:1.35}
+.item-d{font-size:13px;color:var(--muted);line-height:1.5;margin-top:4px}
+.item-tip{margin-top:8px;padding:8px 10px;border-radius:10px;background:var(--tip-bg);color:var(--tip);font-size:12.5px;line-height:1.45}
+.item-meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px;align-items:center}
+.pill{font-size:11.5px;font-weight:600;padding:3px 8px;border-radius:999px;background:var(--soft);color:var(--muted)}
+.pill.sep{background:var(--warn-bg);color:var(--warn)}
+.assign{margin-left:auto;display:flex;align-items:center;gap:6px}
+.assign select{min-height:44px;border:1px solid var(--line);border-radius:9px;background:var(--bg);color:var(--text);font-size:12.5px;padding:0 9px;font-family:inherit}
+.del-custom{border:none;background:none;color:var(--muted);font-size:12.5px;cursor:pointer;min-height:44px;padding:0 10px;font-family:inherit;display:inline-flex;align-items:center}
+.item.done{background:var(--done-bg);border-color:transparent;opacity:.82;padding:9px 13px}
+.item.done .item-d,.item.done .item-tip,.item.done .item-meta,.item.done .assign-row{display:none}
+.item.done .item-top{align-items:center}
+.item.done .chk{background:var(--done);border-color:var(--done);color:#fff;width:20px;height:20px;min-width:20px;font-size:12px;margin-top:0}
+.item.done .item-t{text-decoration:line-through;color:var(--done);font-size:14px;font-weight:600}
+.done-who{display:none;margin-left:auto;font-size:11.5px;font-weight:600;color:var(--done);white-space:nowrap}
+.item.done .done-who{display:inline-block}
+.call-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:10px}
+.call-item{display:flex;flex-direction:column;justify-content:center;min-height:54px;border:1px solid var(--line);border-radius:12px;background:var(--bg);padding:9px 11px;text-decoration:none;color:var(--text)}
+.call-item b{font-size:13.5px}
+.call-item span{font-size:11.5px;color:var(--muted);margin-top:2px}
+details.fold summary{font-size:14px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;min-height:44px}
+details.fold summary::-webkit-details-marker{display:none}
+.card.fold{padding:6px 16px}
+.fold-body{margin-top:10px;font-size:13px;line-height:1.6;color:var(--muted)}
+.fold-body strong{color:var(--text)}
+.btn-reset{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:10px;padding:9px 12px;font-size:12.5px;cursor:pointer;min-height:44px;font-family:inherit}
+.toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom));transform:translateX(-50%);background:#191B1F;color:#fff;padding:10px 16px;border-radius:999px;font-size:13px;font-weight:600;opacity:0;pointer-events:none;transition:opacity .2s;z-index:20;white-space:nowrap}
+.toast.on{opacity:.95}
+.footer-note{font-size:12px;color:var(--muted);line-height:1.55;margin-top:14px;padding:0 2px}
+.fold-h{font-size:13.5px;font-weight:800;color:var(--text);margin:14px 0 4px;letter-spacing:-.01em;display:flex;align-items:center;gap:6px}
+.fold-h:first-child{margin-top:2px}
+.kv{display:flex;flex-direction:column;gap:2px;padding:8px 0;border-bottom:1px solid var(--line);min-width:0}
+.kv:last-of-type{border-bottom:none}
+.kv b{color:var(--text);font-size:13px;font-weight:700}
+.kv span{font-size:12.5px;line-height:1.55;overflow-wrap:anywhere}
+.fold-note{margin:10px 0 4px;padding:8px 10px;border-radius:10px;background:var(--soft);font-size:12px;line-height:1.5}
+.fold-body .fold-h + .kv{margin-top:0}
+.view-switch{display:flex;gap:6px;margin:0 0 8px}
+.vbtn{flex:1;min-height:44px;border:1px solid var(--line);border-radius:999px;background:var(--card);color:var(--muted);font-size:12.5px;font-weight:700;cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;justify-content:center;gap:4px;padding:0 8px}
+.vbtn.on{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+.trip-hint{font-size:12px;color:var(--muted);margin:-4px 2px 10px;line-height:1.45}
+.pill.due-pill{background:var(--accent-soft);color:var(--accent);font-weight:700}
+.pill.due-pill.urgent{background:var(--warn-bg);color:var(--warn)}
+.pill.due-pill.over{background:var(--over-bg);color:var(--over)}
+.due.trip-count{font-weight:700}
+.pace{font-size:12px;color:var(--muted);margin-top:8px;line-height:1.45}
+.once-grid{display:grid;grid-template-columns:1fr;gap:2px}
+@media (min-width:600px){.once-grid{grid-template-columns:1fr 1fr;gap:18px}}
+.once-col .fold-h{margin-top:8px}
+.once-list{list-style:none;margin:0;padding:0}
+.once-list li{display:flex;flex-direction:column;gap:1px;padding:8px 0;border-bottom:1px solid var(--line);font-size:12.5px;line-height:1.5;color:var(--muted)}
+.once-list li:last-child{border-bottom:none}
+.once-list b{color:var(--text);font-size:13px}
+.once-auto li b::before{content:'✓ ';color:var(--done);font-weight:800}
+.memo-lead{font-size:12.5px;line-height:1.55;color:var(--muted);margin:4px 0 8px}
+.memo-list{list-style:none;margin:0;padding:0}
+@media (min-width:600px){.memo-list{display:grid;grid-template-columns:1fr 1fr;column-gap:18px}}
+.memo-list li{padding:7px 0;border-bottom:1px dashed var(--line);font-size:12.5px;line-height:1.5;color:var(--muted)}
+.memo-list b{color:var(--text);font-size:13px}
+.memo-print .fold-h{margin-top:0}
+@media print{
+  body{background:#fff!important;color:#111!important}
+  .hero{background:#fff!important;color:#111!important;border-bottom:2px solid #222;padding:10px 0 12px}
+  .hero-badge,.hero-ribbon,.hero-stats,.quick-grid,.summary-box,.inline-bar,.tabs,.view-switch,#customSection,.assign-row,.toast,.btn-reset,.privacy-note,.abroad-hint,.next-go,.pace,.print-hide{display:none!important}
+  body.printing-memo .hero{display:none!important}
+  body.printing-memo .wrap > *:not(#safeFold){display:none!important}
+  body.printing-memo #safeFold{border:none!important;padding:0!important;margin:0!important}
+  body.printing-memo #safeFold > summary{display:none!important}
+  body.printing-memo #safeFold .fold-body > *:not(.memo-print){display:none!important}
+  body.printing-memo .memo-print .memo-list{display:grid!important;grid-template-columns:1fr 1fr;column-gap:18px}
+  body.printing-memo .memo-print .fold-note{border:none!important}
+  .card,.item,.warn-box{border-color:#ccc!important;background:#fff!important;color:#111!important;break-inside:avoid}
+  .card{margin-bottom:8px}
+  .item{margin-bottom:6px}
+  .card.fold{padding:2px 12px}
+  details.fold summary{min-height:30px}
+  .footer-note{margin-top:10px}
+  .item.done .item-d,.item.done .item-tip,.item.done .item-meta{display:none!important}
+  .wrap{max-width:none;padding:10px 0}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="hero-in">
+    <span class="hero-badge">무료 공익 체크리스트 · 2026년 12월 기준</span>
+    <div class="hero-title-row">
+      <div class="hero-ribbon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none">
+          <path d="M12 3.2c-2.6 0-4.6 1.9-4.6 4.4 0 2.3 1.7 4.4 4.6 7.3 2.9-2.9 4.6-5 4.6-7.3 0-2.5-2-4.4-4.6-4.4Z" stroke="#181A1E" stroke-width="2.7" stroke-linejoin="round"/>
+          <path d="M10.2 13.4 6.8 20.8M13.8 13.4 17.2 20.8" stroke="#181A1E" stroke-width="2.7" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <h1>사후 행정 정리</h1>
+    </div>
+    <p>부모님·배우자·가족 누구의 일이든, 아래 상황만 고르면 우리 집에 맞는 법정 기한과 체크리스트만 남아요.</p>
+    <div class="hero-stats">
+      <div class="stat"><b id="statDone">0 / 0</b><span>완료 항목</span></div>
+      <div class="stat"><b id="statNext">-</b><span>가장 빠른 기한</span></div>
+      <div class="stat"><b id="statSep">0건</b><span>안심상속 제외</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="card">
+    <label class="date-lbl" for="deathDate">돌아가신 날짜 <span class="print-hide">(누르면 달력이 열려요)</span></label>
+    <div class="date-btn empty" id="dateBtn">
+      <span id="dateLabel">날짜 선택하기</span>
+      <span class="cal-ic" aria-hidden="true">📅</span>
+      <input type="date" id="deathDate" aria-label="돌아가신 날짜">
+    </div>
+    <p class="hint">※ 뒤늦게 아신 경우: 사망신고는 ‘사망 사실을 안 날부터 1개월’, 상속포기·한정승인은 ‘상속개시를 안 날부터 3개월’이 법정 기준이에요. D-Day는 사망일(안 날을 넣으면 그 날)을 기준으로 계산한 참고값이고, 마감일이 토요일·공휴일이면 다음 영업일까지예요.</p>
+
+    <details class="known-fold" id="knownFold">
+      <summary>뒤늦게 알게 됐다면? ‘안 날’로 다시 계산</summary>
+      <label class="date-lbl" for="knownDate" style="margin:8px 0 6px">사망 사실을 안 날 (선택)</label>
+      <div class="date-btn empty" id="knownBtn">
+        <span id="knownLabel">사망일과 같이 계산</span>
+        <span class="cal-ic" aria-hidden="true">📅</span>
+        <input type="date" id="knownDate" aria-label="사망 사실을 안 날">
+      </div>
+      <p class="hint" style="margin:6px 2px 8px">사망신고(1개월)와 상속포기·한정승인(3개월)은 ‘안 날’부터 세요. 비워 두면 사망일과 같은 날로 계산하고, 사망일보다 앞선 날짜는 적용하지 않아요.</p>
+      <button type="button" class="del-custom" id="clearKnownBtn" style="display:none;padding:0 2px">안 날 비우기</button>
+    </details>
+
+    <span class="sec-lbl">우리 집 상황 선택 (필요한 항목만 자동으로 떠요)</span>
+    <div class="chip-grid" id="optChips">
+      <button type="button" class="opt-chip" data-opt="real">🏠 부동산</button>
+      <button type="button" class="opt-chip" data-opt="rent">🔑 전·월세</button>
+      <button type="button" class="opt-chip" data-opt="car">🚗 차량</button>
+      <button type="button" class="opt-chip" data-opt="biz">🏪 사업자</button>
+      <button type="button" class="opt-chip" data-opt="debt">⚠️ 빚 의심</button>
+      <button type="button" class="opt-chip" data-opt="abroad" title="피상속인 또는 상속인이 외국에 주소를 둔 경우">🌍 해외 상속인</button>
+    </div>
+    <p class="abroad-hint" id="abroadHint">🌍 외국에 주소를 둔 상속인이 있으면 상속세·부동산 취득세 기한이 9개월로 늘어나요. 차량 이전등록은 6개월 그대로예요.</p>
+
+    <div style="margin-top:14px">
+      <div class="prog-head">
+        <strong id="progText">진행률 0%</strong>
+        <span id="progCount">0 / 0 완료</span>
+      </div>
+      <div class="bar"><i id="progBar"></i></div>
+    </div>
+
+    <div class="quick-grid">
+      <button type="button" class="qbtn primary" id="copyBtn">📋 가족 공유용 요약</button>
+      <button type="button" class="qbtn" id="printBtn">🖨️ 인쇄·PDF</button>
+      <a class="qbtn" href="https://www.gov.kr" target="_blank" rel="noopener">🏛️ 정부24</a>
+    </div>
+    <div class="summary-box" id="summaryBox">
+      <p class="hint" style="margin:0 0 6px">아래 글을 길게 눌러 전체 선택 → 복사해서 카톡에 붙여넣어 보세요.</p>
+      <textarea id="summaryText" readonly aria-label="가족 공유용 요약"></textarea>
+    </div>
+
+    <div class="inline-bar">
+      <input type="text" id="memberInput" placeholder="가족 이름 추가 (예: 첫째, 둘째)">
+      <button type="button" class="inline-btn" id="addMemberBtn">추가</button>
+    </div>
+    <div class="row" id="memberList" style="margin-top:8px"></div>
+    <p class="privacy-note">🔒 입력한 날짜·가족 이름은 외부로 전송되지 않고 이 기기의 미니앱 저장 공간(localStorage)에만 저장됩니다. 회원가입·로그인·광고·분석 도구 없음.</p>
+  </section>
+
+  <details class="warn-box">
+    <summary><span>먼저 꼭 확인하세요 · 자주 겪는 함정 5가지</span><span>▾</span></summary>
+    <ul>
+      <li><strong>금융거래 신속차단 (2026.09.11 시행):</strong> 사망신고 접수 <em>다음 날</em>부터 모든 금융권(4,890개사)에서 고인 명의 계좌 거래가 차단되고 자동이체가 끊길 수 있어요. 입금은 되고, 치료비·장례비는 증빙 서류를 내면 금융회사가 병원·장례식장 등으로 직접 이체(예외 인출)해 줘요. 공과금·통신·보험료 납부수단은 미리 가족 명의로 바꾸세요.</li>
+      <li><strong>빚 의심 시 인출·해지 금지:</strong> 예금을 찾거나 상속재산을 처분하면 ‘단순승인’으로 볼 수 있어요(민법 제1026조). 상속포기·한정승인(3개월) 전엔 처분하지 마세요.</li>
+      <li><strong>3개월이 지났어도 살릴 길:</strong> 빚이 재산보다 많다는 걸 중대한 과실 없이 몰랐다면 그 사실을 안 날부터 3개월 내 특별한정승인이 가능해요(민법 제1019조 제3항).</li>
+      <li><strong>휴대폰 바로 해지 금지:</strong> 카카오 추모 프로필·계정 정리에 통신사 증빙 서류가 필요합니다. 사진 백업 + 서류 발급부터 챙기세요.</li>
+      <li><strong>카드 해지 ≠ 구독 해지:</strong> 카드만 막으면 결제 실패·미납 채무로 남습니다. 앱스토어·OTT 등 각 서비스에서 직접 해지하세요.</li>
+    </ul>
+  </details>
+
+  <details class="card fold" id="onceFold">
+    <summary>🔀 한 번에 처리 vs 따로 연락<span>▾</span></summary>
+    <div class="fold-body">
+      <p class="memo-lead">영국의 ‘Tell Us Once’는 사망신고 한 번으로 여러 정부 기관과 공공연금에 알려 주는 제도예요. 한국은 사망신고로 자동 이어지는 것과 안심상속 ‘조회’는 한 번에 되지만, 급여 청구·계약 해지는 기관마다 따로 신청해요. 아래 두 줄만 기억하세요.</p>
+      <div class="once-grid">
+        <div class="once-col once-auto">
+          <h3 class="fold-h">✅ 사망신고로 이어지는 것</h3>
+          <ul class="once-list">
+            <li><b>주민등록 말소</b><span>사망신고로 주민등록 신고를 갈음하고, 주민등록증은 주민센터가 회수·파기해요(주민등록법 시행령 제21조·제44조).</span></li>
+            <li><b>금융거래 신속차단</b><span>접수 <em>다음 날</em>부터 모든 금융회사에서 고인 명의의 계좌·카드 거래가 자동으로 차단돼요(2026.9.11 시행, 따로 신청하지 않아도 돼요).</span></li>
+            <li><b>국민연금 사망 신고</b><span>수급권자·수급자가 사망하면 1개월 안에 사망신고를 하면 공단 신고를 갈음해요(국민연금법 제121조 제2항).</span></li>
+            <li><b>기초연금 수급권 상실 신고</b><span>사망신고로 수급권 상실 신고를 한 것으로 봐요(기초연금법 제18조 제2항).</span></li>
+          </ul>
+        </div>
+        <div class="once-col">
+          <h3 class="fold-h">📞 따로 신청·연락해야 하는 것</h3>
+          <ul class="once-list">
+            <li><b>안심상속 원스톱 (조회만)</b><span>사망신고와 함께 신청하면 20종을 한 번에 조회해요. 결과를 받은 뒤 급여 청구·명의변경은 기관별로 따로 해야 해요.</span></li>
+            <li><b>가정법원</b><span>상속포기·한정승인 — 안 날부터 3개월</span></li>
+            <li><b>세무서·구청</b><span>상속세 6개월(피상속인·상속인이 외국에 주소를 두면 9개월), 부동산 취득세 6개월(외국에 주소를 둔 상속인이 있으면 9개월), 고인 종합소득세 6개월, 폐업 부가세 확정신고는 폐업일이 속한 달의 다음 달 25일까지</span></li>
+            <li><b>차량등록사업소</b><span>자동차 이전등록·말소등록 — 6개월</span></li>
+            <li><b>건강보험공단·주민센터</b><span>건강보험 자격상실 신고(14일), 장제급여, 과오납 환급금</span></li>
+            <li><b>은행·보험사</b><span>예금 인출·계좌 해지, 사망보험금 청구(수익자가 직접)</span></li>
+            <li><b>통신사·구독·플랫폼</b><span>휴대폰 해지, 정기구독, 카카오·네이버·구글·애플 계정 — 안심상속 조회에 나오지 않아요</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="fold-note">사망신고로 자동 처리되는 건 사망신고를 마쳤다면 따로 신청하지 않아도 돼요. 다만 반영까지 시간이 걸릴 수 있어 급여·보험금은 해당 기관에 한 번 더 확인하세요.</p>
+    </div>
+  </details>
+
+  <div class="tabs" role="tablist">
+    <button type="button" class="tab on" data-f="all" id="tabAll">전체</button>
+    <button type="button" class="tab" data-f="todo" id="tabTodo">남은 일</button>
+    <button type="button" class="tab" data-f="sep" id="tabSep">안심상속 제외</button>
+  </div>
+
+  <div class="view-switch" role="group" aria-label="목록 보기 방식">
+    <button type="button" class="vbtn on" id="viewDue" aria-pressed="true">⏳ 기한순</button>
+    <button type="button" class="vbtn" id="viewTrip" aria-pressed="false">📍 방문 장소별</button>
+  </div>
+
+  <div id="listRoot"></div>
+
+  <section class="card" id="customSection" style="margin-top:14px">
+    <label class="date-lbl" for="customInput" style="margin-bottom:4px">우리 집 할 일 직접 추가</label>
+    <p class="hint" style="margin:0 0 8px">관리비 명의변경, 반려동물, 지인 연락 등 우리 집만의 일을 자유롭게 넣어 두세요.</p>
+    <div class="inline-bar" style="margin-top:0">
+      <input type="text" id="customInput" placeholder="예: 아파트 관리소 연락하기">
+      <button type="button" class="inline-btn" id="addCustomBtn">추가</button>
+    </div>
+  </section>
+
+  <details class="card fold">
+    <summary>🎒 기관 방문 준비물 한눈에<span>▾</span></summary>
+    <div class="fold-body">
+      <div class="prep-row"><b>주민센터 · 사망신고</b><span>사망진단서(검안서), 신고인 신분증 (가족관계등록부는 공무원이 확인)</span></div>
+      <div class="prep-row"><b>주민센터 · 안심상속</b><span>신청서, 신청인 신분증 (사망신고 후 따로 신청할 때는 가족관계증명서)</span></div>
+      <div class="prep-row"><b>금감원·은행 · 금융거래조회</b><span>상속인 신분증, 사망일·주민번호가 적힌 기본증명서(또는 사망진단서), 사망자 기준 가족관계증명서(3개월 내)</span></div>
+      <div class="prep-row"><b>통신사 · 해지·명의변경</b><span>사망확인서류(사망진단서·기본증명서 등), 가족관계 서류, 신청인 신분증</span></div>
+      <div class="prep-row"><b>차량등록사업소 · 이전등록</b><span>자동차등록증, 고인 기본증명서·가족관계증명서, 상속인 신분증, 상속인 명의 보험가입증명, 상속동의서(다른 상속인이 있을 때)</span></div>
+      <div class="prep-row"><b>구청 · 취득세</b><span>취득세 신고서, 고인 기본증명서·가족관계증명서(상세), 상속재산분할협의서</span></div>
+      <p class="hint">기관·지자체마다 요구 서류가 조금씩 달라요. 방문 전 전화로 한 번 더 확인하세요.</p>
+    </div>
+  </details>
+
+  <details class="card fold" id="practicalFold">
+    <summary>📱 통신사·플랫폼·은행 실무 요약<span>▾</span></summary>
+    <div class="fold-body">
+      <h3 class="fold-h">🏦 은행 상속예금 · 소액 간편인출</h3>
+      <div class="kv"><b>300만 원 이하</b><span>상속예금 원금 총액이 300만 원 이하이면 상속인 중 1인 신청으로 인출할 수 있어요(은행별 기준, 상속인 간 분쟁이 보이면 거절될 수 있음).</span></div>
+      <div class="kv"><b>300만 ~ 1,000만 원</b><span>상속인 2/3 이상이 신청하면 인출할 수 있는 은행도 있어요(내점이 어려운 상속인의 사유 확인·증빙 필요).</span></div>
+      <div class="kv"><b>공통 서류</b><span>내점 상속인 신분증, 고인 가족관계증명서(상세), 고인 기본증명서. 미내점 상속인은 위임장과 인감증명서(또는 본인서명사실확인서, 3개월 내 발급).</span></div>
+      <div class="kv"><b>확인할 점</b><span>2024년 8월 소액 인출 한도가 100만 원에서 300만 원으로 올랐고, 2026년에도 이 기준이 이어지고 있어요. 금융회사마다 조금씩 다르니 방문 전에 은행에 확인하세요.</span></div>
+
+      <h3 class="fold-h">📵 통신사 사망 해지</h3>
+      <div class="kv"><b>위약금 면제</b><span>SK텔레콤·KT는 사망 증빙 시 약정 위약금을 면제하고, KT는 할인반환금도 면제해요. LG유플러스는 선택약정 할인반환금·지원금반환금을 청구하지 않아요.</span></div>
+      <div class="kv"><b>남는 채무</b><span>단말기 할부금과 미납 요금은 면제 대상이 아니고 상속채무로 남아요(한정승인 시 상속재산 한도).</span></div>
+      <div class="kv"><b>준비 서류</b><span>사망 확인 서류(사망진단서·기본증명서 등) + 가족관계 서류(가족관계증명서·주민등록등본 중) + 신청인 신분증. KT는 두 서류 모두 가족관계가 확인돼야 해요.</span></div>
+      <div class="kv"><b>접수 방법</b><span>가족이 매장을 방문하는 것이 원칙이에요(전화·팩스·우편은 본인만). 알뜰폰은 가입한 알뜰폰 회사 고객센터에 문의하세요(온라인·전화 접수 회사별 상이).</span></div>
+      <div class="kv"><b>해지 전 발급</b><span>카카오 제출용 통신사 서류: SKT ‘이용계약 등록사항 증명서’ · KT ‘원부 증명서’ · LG U+ ‘가입 사실 확인서’.</span></div>
+
+      <h3 class="fold-h">💬 카카오 · 네이버 · 구글 · 애플 계정</h3>
+      <div class="kv"><b>카카오</b><span>고객센터 &gt; 문의하기 &gt; 고인의 계정 탈퇴. 요청서 + 고인 통신사 증빙 + 사망 표기 가족관계증명서 + 신청인 신분증 사본(주민번호 등 마스킹), 환불 시 통장 사본. 추모 프로필은 요청서에서 선택(먼저 탈퇴하면 전환 불가, 기본 5년·최대 10년). 대화 내용은 제공되지 않아요.</span></div>
+      <div class="kv"><b>네이버</b><span>사전 지정 제도는 없고, 아이디를 아는 경우에만 ‘사망자 아이디 탈퇴 요청’이 가능해요. 사망 확인 서류 + 고인 기준 가족관계증명서 + 동의서(공기관 발급분, 주민번호 뒤 7자리 마스킹). 탈퇴·Npay 잔액 유무 조회·공개 자료 백업만 도와줘요.</span></div>
+      <div class="kv"><b>구글</b><span>생전 ‘휴면 계정 관리자’에 최대 10명을 지정하면 일정 기간 미사용 시 지정한 데이터가 전달돼요. 설정이 없으면 유족이 ‘고인이 된 사용자의 계정 관련 요청’으로 계정 해지, 데이터·자금 전달을 요청할 수 있어요. 비밀번호는 제공되지 않아요.</span></div>
+      <div class="kv"><b>애플</b><span>생전 ‘유산 관리자’ 지정 + 접근 키가 있으면 사망진단서와 함께 제출해 유산 계정으로 최대 3년간 접근해요(키체인·구입 콘텐츠 제외). 없으면 법원 명령서 등이 필요할 수 있고, 계정 영구 삭제 요청은 따로 가능해요.</span></div>
+      <p class="fold-note">2026년 12월 각사 공식 안내 기준이에요. 서류와 방법은 바뀔 수 있으니 신청 직전에 해당 고객센터에서 한 번 더 확인하세요.</p>
+    </div>
+  </details>
+
+  <details class="card fold" id="safeFold">
+    <summary>🛡️ 명의 도용 방지 · 남겨 둘 1장 사전 메모<span>▾</span></summary>
+    <div class="fold-body">
+      <h3 class="fold-h">🛡️ 고인 명의 도용 막기</h3>
+      <div class="kv"><b>신분증·카드는 한곳에 모아 두기</b><span>주민등록증은 주민센터가 회수·파기해요(주민등록법 시행령 제44조). 운전면허증·여권·건강보험증·카드는 버리지 말고 한곳에 모아 두세요. 카드는 해지 전에 정기결제·자동이체 내역부터 확인하세요.</span></div>
+      <div class="kv"><b>사망신고 전 거래 확인</b><span>금융거래 차단은 사망신고 접수 <em>다음 날</em>부터 작동해요. 그전에 이미 빠져나간 거래는 자동으로 취소되지 않으니, 계좌 거래내역과 최근 카드 명세서를 한 번 확인해 두세요.</span></div>
+      <div class="kv"><b>부고에 개인정보는 최소로</b><span>생년월일·상세 주소·집을 비우는 기간은 부고나 장례 공고에 적지 않는 편이 좋아요.</span></div>
+      <div class="kv"><b>수상한 청구·개통이 있으면</b><span>모르는 카드 청구·대출 안내·휴대폰 개통은 해당 금융회사·통신사에 이의를 제기하고, 도용이 의심되면 경찰(112)이나 금융감독원(1332)에 신고하세요.</span></div>
+      <div class="kv"><b>비밀번호는 넘겨주지 않기</b><span>고인 계정은 각 플랫폼의 유족 절차로 정리하고, 비밀번호·대화 내용을 요구하는 곳이 있으면 응하지 마세요.</span></div>
+
+      <div class="memo-print">
+        <h3 class="fold-h">📝 다음에 덜 힘들게 남기는 1장 사전 메모</h3>
+        <p class="memo-lead">언젠가 가족이 몰라서 헤매지 않도록 <strong>한 장</strong>만 적어 두는 칸이에요. <strong>유언장이 아니고 법적 효력이 없어요.</strong> 비밀번호·비밀번호 힌트는 적지 마세요.</p>
+        <ul class="memo-list">
+          <li>□ <b>계좌·카드</b> — 거래 은행, 카드사, 연락처</li>
+          <li>□ <b>보험·연금</b> — 보험사·상품, 국민연금·공무원연금 등</li>
+          <li>□ <b>집·차·임대차</b> — 계약서 있는 곳, 대출·관리비 납부처</li>
+          <li>□ <b>정기결제</b> — 구독·앱스토어·자동이체 목록</li>
+          <li>□ <b>연락할 사람</b> — 가족, 회사, 오래된 친구와 연락처</li>
+          <li>□ <b>장사 방식</b> — 매장·화장·봉안, 장지에 대한 바람(참고용)</li>
+          <li>□ <b>사진·계정</b> — 백업해 두고 싶은 것, 지워 주길 바라는 것</li>
+          <li>□ <b>전하고 싶은 말</b></li>
+        </ul>
+        <p class="fold-note">이 메모는 가족이 참고하는 일반 정보예요. 유언은 법이 정한 방식(자필증서·공정증서 등)으로 따로 작성해야 효력이 있어요. 유언·상속에 관한 판단은 변호사·가정법원 등 전문가와 확인하세요.</p>
+      </div>
+      <div class="inline-bar print-hide"><button type="button" class="inline-btn" id="printMemoBtn">🖨️ 이 1장 메모만 인쇄</button></div>
+    </div>
+  </details>
+
+  <details class="card fold" id="specialFold">
+    <summary>🧩 특별한 경우 보강 (해당될 때만)<span>▾</span></summary>
+    <div class="fold-body">
+      <div class="kv"><b>미성년자 상속인이 있을 때</b><span>성년이 되기 전에 단순승인했더라도 성년이 된 뒤 상속채무가 재산보다 많다는 걸 안 날부터 3개월 내 한정승인이 가능해요(민법 제1019조 제4항). 미성년자의 3개월 기한은 친권자·후견인이 상속개시를 안 날부터 세며(제1020조), 친권자와 자녀의 이해가 상충하면 특별대리인 선임(민법 제921조)이 필요할 수 있어요. 기한 연장은 가정법원에 청구할 수 있어요.</span></div>
+      <div class="kv"><b>기초생활수급자 · 차상위</b><span>장제급여는 2026년 1구당 80만 원. 생계·의료·주거급여 중 하나 이상을 받던 수급자가 사망한 경우라면 실제 장례를 치른 사람이 주민센터(전국 어디서나) 또는 복지로에서 신청할 수 있어요(처리 4일 이내). 교육급여만 받았거나 차상위계층이면 장제급여 대상이 아니므로, 지자체 자체 장례지원·공영장례를 129나 주민센터에 물어보세요.</span></div>
+      <div class="kv"><b>공무원 · 사학 · 군인연금</b><span>국민연금이 아닌 각 공단에 유족급여를 청구해요(공무원 1588-4321 · 사학 1588-4110 · 군인 1577-9090). 재직기간 등 요건에 따라 유족연금·유족일시금이 달라지고, 청구권 시효는 사유가 생긴 날부터 5년이에요. 안심상속 조회에도 가입 유무가 포함돼요.</span></div>
+      <div class="kv"><b>임대차 — 고인이 세입자</b><span>임차권과 보증금 반환청구권은 상속재산으로 상속인에게 넘어가요. 상속인 없이 사망하면 함께 살던 사실혼 배우자가 승계하고, 상속인이 따로 살았다면 사실혼 배우자와 2촌 이내 친족이 공동으로 승계해요. 사망 후 1개월 안에 임대인에게 반대의사를 밝히면 승계를 포기할 수 있어요(주택임대차보호법 제9조).</span></div>
+      <div class="kv"><b>임대차 — 고인이 집주인</b><span>임대인 지위와 보증금 반환채무가 상속인에게 승계되고, 공동상속인의 보증금 반환채무는 불가분채무로 봐요(대법원 2015다59801). 만료 6~2개월 전까지 갱신거절·변경 통지가 없으면 2년 자동 갱신되고(제6조), 임차인은 언제든 해지 통지를 해 통지 후 3개월에 계약을 끝낼 수 있어요(제6조의2). 계약갱신요구권은 1회예요.</span></div>
+      <div class="kv"><b>인감 발급 불가 · 장애 · 후견인</b><span>사망신고 후에는 고인 인감증명서를 발급받을 수 없어 상속인은 기본증명서·가족관계증명서로 대체해요. 성년후견·한정후견은 가정법원 심판으로 선임되고, 후견인이 상속재산을 처분할 때는 가정법원 허가 등 절차가 필요해요. 상속인이 미성년·장애 등으로 직접 처리하기 어려우면 특별대리인 선임을 안내받으세요.</span></div>
+      <div class="kv"><b>연락이 안 되는 공동상속인</b><span>협의분할은 상속인 전원의 합의가 있어야 해요(한 명이라도 빠지면 효력이 없음). 연락이 닿지 않으면 가정법원에 상속재산분할심판을 청구할 수 있고, 소재불명은 주민등록초본 등으로 확인한 뒤 공시송달로 진행해요(첫 공시송달은 게시 2주 후 효력). 생전 간병·부양 기여분과 생전 증여도 함께 다뤄지니 법원·변호사 상담을 받으세요.</span></div>
+      <div class="kv"><b>1인 가구 · 연락처 없는 상속인 · 무연고 사망</b><span>연고자가 없거나 시신 인수를 거부하면 지자체가 장례·화장·봉안을 처리해요(장사등에 관한 법률 제12조). 공영장례 지원은 지자체 조례마다 달라 129·주민센터에 문의하세요(서울 1668-3412). 생전에 지정한 사람이나 오래 친분이 있던 사람도 장례를 주관할 수 있어요.</span></div>
+      <div class="kv"><b>외국인 사망 · 산재 유족</b><span>본국 대사관·영사관, 외국인종합안내센터(1345), 외국인력상담센터(1577‑0071)에 상담하세요. 업무상 사망이면 산재 유족급여·장례비는 근로복지공단(1588‑0075)에 청구하고, 서류 영문 번역·아포스티유·국민연금 반환일시금은 국가별 사회보장협정과 체류자격에 따라 달라 기관에 직접 확인하세요.</span></div>
+      <p class="fold-note">※ 해당되는 경우에만 펼쳐 보세요. 모두 일반 안내이며, 구체적인 판단과 신청은 가정법원·주민센터·전문가와 확인하세요.</p>
+    </div>
+  </details>
+
+  <details class="card fold" id="adminFold">
+    <summary>🏛️ 장례·화장·지자체·법원 안내<span>▾</span></summary>
+    <div class="fold-body">
+      <h3 class="fold-h">⚱️ 장례·화장·장지 (장사 등에 관한 법률)</h3>
+      <div class="kv"><b>매장·화장 시기</b><span>사망하거나 사산한 때부터 24시간이 지난 뒤에만 매장·화장할 수 있어요(제6조).</span></div>
+      <div class="kv"><b>화장 신고</b><span>화장 전에 화장시설을 관할하는 시·군·구청장(공설화장시설은 그 시설을 관리하는 지자체)에게 신고해요(제8조 제2항·제4항). 화장신고서와 사망진단서(시체검안서) 또는 읍·면·동장 확인서를 냅니다. 신고 없이 화장하면 300만 원 이하 과태료(제42조).</span></div>
+      <div class="kv"><b>매장 신고</b><span>매장한 뒤 <strong>30일 이내</strong>에 매장지를 관할하는 시·군·구청장에게 신고해요(제8조 제1항). 묘를 이장(개장)할 때는 유골이 있는 곳과 옮길 곳 관할에 각각 신고해요(제8조 제3항).</span></div>
+      <div class="kv"><b>화장 예약</b><span>전국 화장시설 예약 창구는 보건복지부 e하늘 장사정보시스템(15774129.go.kr · 1577-4129) 하나로 모여 있어요. 회원가입 없이 신청인 본인인증으로 예약하고, 시설마다 관내·관외 요금이 달라요.</span></div>
+      <div class="kv"><b>봉안·자연장</b><span>화장한 유골은 봉안시설이나 자연장지에 안치해요. 공설시설 이용료와 운영 기준은 지자체 조례에 따라 달라요.</span></div>
+      <div class="kv"><b>장례식장 이용 기준</b><span>장례식장은 임대료·수수료·장례용품 품목별 가격표를 보기 쉬운 곳에 게시하고 e하늘에 등록해야 해요(제29조 제4항). 게시한 가격 외의 금품을 받거나 장례용품 구매·사용을 강요하면 안 되고(제5항), 계약 전에 내용을 설명하고 거래명세서를 발급해야 해요(제8·9항).</span></div>
+      <div class="kv"><b>위반 시 · 신고처</b><span>가격표 미게시·추가 금품 수령·강매 등은 시정명령·영업정지 대상이고 300만 원 이하 과태료가 부과돼요(제32조·제42조). 상담·신고는 보건복지상담센터 129, 정부민원안내 110, 관할 시·군·구 장사 담당부서로 하세요.</span></div>
+
+      <h3 class="fold-h">📍 시·도·시·군·구 지자체 차이</h3>
+      <div class="kv"><b>화장장려금</b><span>지자체 조례가 있는 곳만 운영해요. 관내 주민등록 기간, 대상(고령·장애인·영아 등), 금액, 신청기한(화장일·사망신고일부터 90일 또는 6개월 등)이 지자체마다 달라요.</span></div>
+      <div class="kv"><b>공영장례 · 무연고 사망</b><span>공영장례 대상·지원 내용·문의처도 조례마다 달라요. 무연고 사망자 처리 공고는 e하늘 '무연고 공고'에서 볼 수 있어요.</span></div>
+      <div class="kv"><b>확인 방법</b><span>지원금액을 단정하지 말고, 고인 주소지 관할 시·군·구청·주민센터 또는 e하늘 '지자체 지원사항'에서 확인하세요.</span></div>
+
+      <h3 class="fold-h">⚖️ 가정법원 (상속포기·한정승인)</h3>
+      <div class="kv"><b>관할 법원</b><span>피상속인(고인)의 주민등록상 최후 주소지를 관할하는 가정법원이에요(가사소송법 제44조 제1항 제6호). 최후 주소지가 국내에 없거나 알 수 없으면 서울가정법원이 관할해요.</span></div>
+      <div class="kv"><b>준비 서류</b><span>상속포기·한정승인 신고서(가사소송규칙 제75조), 신고인 인감증명서, 한정승인은 상속재산 목록. 그 밖에 고인 기본증명서·가족관계증명서·주민등록초본 등은 법원 보정 안내에 따르면 돼요.</span></div>
+      <div class="kv"><b>인지대·송달료</b><span>인지대는 청구인 1인당 5,000원(전자소송 4,500원), 송달료는 청구인 1인당 6회분이에요(2026년 7월 기준 1회 5,640원, 합계 33,840원). 접수 법원과 납부일 기준으로 확인하세요. 비용이 부담되면 각하 전에 절차구조(재판비용 납입유예)를 신청할 수 있어요.</span></div>
+      <div class="kv"><b>보정명령</b><span>서류나 비용이 빠지면 법원이 기한(보통 5~10일)을 정해 보정을 명령해요. 기한 안에 보완하지 않으면 심판청구가 각하될 수 있어요. 송달받은 명령서의 항목과 기한을 그대로 확인하고, 기한 내 제출이 어려우면 담당 재판부에 문의하세요.</span></div>
+      <div class="kv"><b>기한을 놓치면</b><span>3개월 안에 포기·한정승인을 하지 않으면 단순승인으로 간주돼 빚까지 개인 재산으로 책임지게 돼요(민법 제1026조 제2호). 기한은 제척기간이라 늦게 보완할 수 없어요. 다만 채무초과를 중대한 과실 없이 몰랐다면 안 날부터 3개월 내 특별한정승인, 미성년자는 성년 후 3개월 내 한정승인이 가능해요(제1019조 제3·4항). 각하 결정에 이의가 있으면 고지일부터 14일 안에 즉시항고할 수 있어요.</span></div>
+      <p class="fold-note">※ 모두 공식 절차의 일반 안내이며 법률 자문·대행이 아니에요. 관할 가정법원·주민센터·시·군·구청에서 최종 확인하세요.</p>
+    </div>
+  </details>
+
+  <details class="card fold">
+    <summary>📞 공식 전화 · 바로가기 모음<span>▾</span></summary>
+    <div class="call-grid">
+      <a class="call-item" href="tel:1355"><b>국민연금공단 · 1355</b><span>유족연금 · 사망일시금</span></a>
+      <a class="call-item" href="tel:15771000"><b>건강보험공단 · 1577‑1000</b><span>자격상실 · 보험료 정산</span></a>
+      <a class="call-item" href="tel:126"><b>국세청 상담 · 126</b><span>상속세 · 폐업신고</span></a>
+      <a class="call-item" href="tel:1332"><b>금융감독원 · 1332</b><span>상속인 금융거래조회</span></a>
+      <a class="call-item" href="tel:114"><b>통신사 고객센터 · 114</b><span>해지 · 증빙 서류</span></a>
+      <a class="call-item" href="tel:129"><b>보건복지상담 · 129</b><span>장제급여 · 복지 상담</span></a>
+      <a class="call-item" href="tel:110"><b>정부민원안내 · 110</b><span>사망신고 · 안심상속 안내</span></a>
+      <a class="call-item" href="tel:15774129"><b>e하늘 장사정보 · 1577‑4129</b><span>화장 예약 · 장사시설 가격</span></a>
+      <a class="call-item" href="https://www.gov.kr/portal/onestopSvc/safeInheritance" target="_blank" rel="noopener"><b>안심상속 원스톱 ↗</b><span>정부24 · 재산 통합 조회</span></a>
+      <a class="call-item" href="https://cont.insure.or.kr" target="_blank" rel="noopener"><b>내보험 찾아줌 ↗</b><span>숨은 보험금 조회</span></a>
+      <a class="call-item" href="https://fine.fss.or.kr" target="_blank" rel="noopener"><b>금감원 파인 ↗</b><span>상속인 금융거래조회 결과</span></a>
+      <a class="call-item" href="https://www.hometax.go.kr" target="_blank" rel="noopener"><b>홈택스 ↗</b><span>상속세 · 폐업신고</span></a>
+    </div>
+  </details>
+
+  <details class="card fold">
+    <summary>안내 · 만든 이유 · 초기화<span>▾</span></summary>
+    <div class="fold-body">
+      <strong>• 왜 만들었나요:</strong> 장례 직후 슬픔 속에서 법정 기한을 놓치거나 헛걸음하는 일을 줄이기 위해 무료로 정리한 공익 체크리스트예요.<br>
+      <strong>• 안내 범위:</strong> 법령·공공기관 안내를 바탕으로 직접 정리한 일반 정보이며, 개별 사안에 대한 법률·세무 상담이나 신고·문서 작성 대행이 아닙니다. 광고·제휴·수수료 등 어떤 대가도 받지 않아요.<br>
+      <strong>• 확인 방법:</strong> 구체적인 판단과 신청은 주민센터·세무서·가정법원, 또는 변호사·세무사 등 전문가와 확인하세요.<br>
+      <strong>• 개인정보:</strong> 입력한 날짜·가족 이름은 외부로 전송되지 않고 이 미니앱의 저장 공간(localStorage)에만 저장됩니다. ‘전체 초기화’로 언제든 지울 수 있어요.<br>
+      <strong>• 기준일:</strong> 2026년 12월 25일 법령·공공기관 안내 확인. 제도는 바뀔 수 있어요.<br>
+      <div style="margin-top:10px;display:flex;justify-content:flex-end">
+        <button type="button" class="btn-reset" id="resetBtn">전체 초기화</button>
+      </div>
+    </div>
+  </details>
+
+  <p class="footer-note">
+    ※ 근거: 가족관계등록법 제84조·제122조 · 민법 제1019조·제1026조 · 상속세 및 증여세법 제67조 · 지방세법 제20조 · 자동차등록령 제26조·제31조 · 국민건강보험법 제10조 · 상법 제662조 · 국민연금법 제115조 · 주택임대차보호법 제6조·제9조 · 민법 제1019조 제4항·제1020조 · 공무원연금법 제88조 · 장사등에 관한 법률 제6조·제8조·제12조·제29조 · 가사소송법 제44조 · 행정안전부 안심상속 기준(2026.12.30 개정) · 금융위원회 신속차단 안내. 2026년 12월 25일 확인 기준의 참고 정보이며, 개별 사안은 주민센터·세무서·가정법원에서 최종 확인하세요.
+  </p>
+</div>
+
+<div class="toast" id="toast">완료</div>
+
+<script>
+const ITEMS = [
+  { id:'docs_copy', trip:'office', grp:'m1', title:'사망진단서·가족관계증명서 원본 여러 통 준비', desc:'은행·보험사·관공서마다 원본을 요구하는 곳이 많아 1통으론 부족합니다. 방문 전 미리 여러 통 떼어 파일로 묶어 두세요.', place:'병원 · 주민센터', tag:'현장 필수 팁', tip:'기관마다 요구 서류가 달라 헛걸음하기 쉬우니 방문 전 전화로 꼭 확인하세요.', sep:false },
+  { id:'death_report', trip:'office', grp:'m1', title:'사망신고', desc:'주민센터·가족관계등록관서 방문 또는 우편(정부24 온라인 제출은 안 돼요). 사망진단서(검안서)와 신고인 신분증을 챙기세요. 지연 시 5만 원 이하 과태료.', place:'주민센터', tag:'안 날부터 1개월', tip:'처리기간은 지체 없이지만 서류 송부 등으로 며칠 걸릴 수 있어요. 사망신고 접수 다음 날부터 고인 명의 금융거래가 차단됩니다.', sep:false },
+  { id:'work_final', trip:'home', grp:'m1', title:'직장에 마지막 급여·퇴직금 정산 확인', desc:'재직 중이었다면 회사가 사망일부터 14일 내에 마지막 급여·보상금을 정산해야 해요. 퇴직금·미지급 임금은 상속인이 청구할 수 있고 3년이 지나면 소멸해요.', place:'회사 인사·급여팀', tag:'재직자 해당', tip:'회사에 사망 사실을 알리고 마지막 급여·퇴직금·연차수당·단체보험을 확인하세요. 상속포기·한정승인을 생각 중이라면 수령 전에 전문가와 상의하세요.', sep:false },
+  { id:'nhis', trip:'home', grp:'m1', title:'건강보험 자격상실 정산 · 장제급여 확인', desc:'자격은 사망일 다음 날 상실되고, 회사(직장) 또는 세대주가 14일 내 신고해요. 보험료는 사망한 달까지 부과되고 과오납은 돌려받을 수 있어요. 기초생활 생계·의료·주거급여 수급자였다면 장제급여(1구 80만 원)를 주민센터에 신청하세요.', place:'건보공단(1577-1000)', tag:'빠른 확인 권장', tip:'사망 전 병원비가 많았다면 본인부담상한제 환급금이 있을 수 있어요. 상속포기·한정승인 결론을 먼저 낸 뒤 신청하세요.', sep:false },
+  { id:'autopay', trip:'home', grp:'m1', title:'가족이 쓰는 공과금·인터넷 납부 변경', desc:'사망신고 접수 다음 날부터 고인 계좌의 자동이체가 멈출 수 있어요. 통신·전기·가스·보험료 납부수단을 가족 명의로 미리 바꾸세요.', place:'통신 · 한전 · 가스', tag:'안심상속 제외', tip:'급한 장례비·치료비는 가족관계증명서 등 증빙을 내면 금융회사가 병원·요양원·장례식장으로 직접 이체하는 예외 인출이 가능해요. 고인 계좌로의 입금은 됩니다.', sep:true },
+  { id:'rent_lease', trip:'home', grp:'m1', opt:'rent', title:'전·월세 계약 정리 (고인이 세입자·집주인인 경우)', desc:'고인이 세입자라면 보증금 반환청구권이 상속재산이 되고, 집주인이라면 임대인 지위가 상속인에게 승계돼요. 임대인·중개사와 보증금 반환·명의변경을 서면으로 정리하세요.', place:'임대인 · 공인중개사', tag:'전·월세 해당', tip:'집주인이 돌아가셨다면 임대인 지위는 상속인에게 승계되고(주택임대차보호법 제3조), 공동상속인의 보증금 반환채무는 불가분채무로 봅니다(대법원 2021. 1. 28. 선고 2015다59801). 상속인 없이 세입자가 사망한 경우의 승계는 아래 ‘특별한 경우 보강’을 보세요. 어느 쪽이든 상속인 전원이 협의해 서면으로 남기세요.', sep:true },
+  { id:'phone', trip:'telco', grp:'m1', title:'휴대폰 사진 백업 → 서류 발급 → 해지/명의변경', desc:'바로 해지 금지! 사진·연락처를 옮기고 카카오 추모 프로필용 통신사 증빙 서류까지 챙겨 방문하세요. 사망으로 인한 해지는 약정 위약금이 면제돼요(통신사별 차이는 아래 실무 요약 참고).', place:'통신사 지점(114)', tag:'안심상속 제외', tip:'위약금 면제: SKT·KT는 약정 위약금(KT는 할인반환금도), LG U+는 할인반환금·지원금반환금 청구 안 함. 단말기 할부금·미납요금은 상속채무로 남습니다. 카카오 제출용 서류명: SKT 이용계약 등록사항 증명서 · KT 원부 증명서 · LG U+ 가입 사실 확인서 — 해지 전에 발급받으세요. M-Safer 조회는 본인 인증이 필요하고, 알뜰폰은 가입한 알뜰폰 회사 고객센터에 문의하세요.', sep:true },
+  { id:'sub', trip:'home', grp:'m1', title:'카드 명세서로 정기구독·자동결제 해지', desc:'페이인포·안심상속에는 구독 목록이 안 나오고, 페이인포는 본인 인증이 필요해 고인 명의로는 조회하기 어려워요. 2~3개월치 카드 명세서를 훑어 앱스토어·구글플레이·OTT를 직접 해지하세요.', place:'각 서비스 · 카드사', tag:'안심상속 제외', tip:'카드를 먼저 해지하면 결제만 실패하고 미납 채무로 남을 수 있어요. 고인 계좌에 걸린 자동이체는 은행 창구에서 확인하세요.', sep:true },
+  { id:'sns', trip:'home', grp:'m1', title:'카카오·네이버·구글·애플 계정 정리', desc:'고인 계정 무단 로그인은 분쟁 소지가 있어 각사 유족 절차를 이용하세요. 탈퇴하면 복구되지 않습니다.', place:'각 플랫폼 고객센터', tag:'안심상속 제외', tip:'카카오톡 추모 프로필은 탈퇴 요청서에서 미리 선택해야 유지돼요(탈퇴 먼저 하면 불가, 5년 유지·최대 10년 연장). 네이버는 사전 지정 제도가 없고 아이디를 아는 경우에만 탈퇴 요청이 돼요. 구글은 생전 ‘휴면 계정 관리자’, 애플은 ‘유산 관리자’ 지정이 있으면 유족이 요청할 수 있어요. 비밀번호·대화 내용은 어디서도 제공되지 않아요.', sep:true },
+  { id:'biz_close', trip:'home', grp:'m1', opt:'biz', title:'고인 명의 사업자 폐업신고 · 부가세 정리', desc:'폐업신고는 지체 없이(홈택스·세무서), 폐업 부가세 확정신고는 폐업일이 속한 달의 다음 달 25일까지예요. 고인의 종합소득세도 상속인이 상속개시일이 속한 달의 말일부터 6개월 내 신고해요.', place:'홈택스 · 세무서(126)', tag:'사업자 해당', tip:'상속인이 사업을 이어받으면 사업자등록 정정신고를 지체 없이 하세요. 폐업 부가세 확정신고서에 폐업 연월일·사유를 적고 사업자등록증을 첨부하면 폐업신고를 한 것으로 봅니다.', sep:true },
+
+  { id:'renounce', trip:'court', grp:'m3', opt:'debt', title:'상속포기 / 한정승인 결정', desc:'빚이 많으면 상속포기, 애매하면 한정승인. 기한을 넘기면 빚까지 단순승인 됩니다(민법 제1019조·제1026조).', place:'관할 가정법원', tag:'안 날부터 3개월', tip:'3개월이 지났어도 빚이 재산보다 많다는 걸 중대한 과실 없이 몰랐다면 안 날부터 3개월 내 특별한정승인(제1019조 제3항)이 가능해요. 미성년 상속인은 성년이 된 뒤 3개월 내 가능(제4항). 빚 상환·거래 상세 조회는 은행 창구 방문이 필요할 수 있어요.', sep:false },
+  { id:'bank_search', trip:'bank', grp:'m3', title:'상속인 금융거래조회 결과 확인', desc:'신청은 금융감독원·은행 등 접수처 방문(온라인·우편 불가). 결과는 접수일로부터 3개월간 금감원 파인에서 확인할 수 있어요. 인출·해지 전 상속 결정부터 마치세요.', place:'금융감독원(파인)', tag:'접수 후 3개월 열람', tip:'증권계좌는 “있음” 문자만 오고 잔고는 영업점에 직접 가야 알려주는 경우가 많습니다. 고인 예금이 300만 원 이하(원금 총액)면 상속인 1인 신청으로 간편 인출이 가능하고, 300만~1,000만 원은 상속인 2/3 이상 기준을 쓰는 은행도 있어요.', sep:false },
+
+  { id:'inh_tax', trip:'home', grp:'m6', title:'상속세 신고·납부', desc:'재산이 공제 한도 이하여도 신고해 두면 나중에 부동산 양도세 취득가액 인정에 유리해요. 기한 내 신고 시 신고세액공제 3%, 무신고 가산세 20%(부정 40%) 주의.', place:'홈택스 · 세무서', tag:'말일부터 6개월', abroadTag:'말일부터 9개월', tip:'피상속인이나 상속인이 외국에 주소를 두면 상단 ‘해외 상속인’ 선택 시 9개월로 바뀝니다(제67조 제4항). 상속재산(사전증여 포함)이 5억 원(배우자가 있으면 10억 원)을 넘으면 낼 세금이 없어도 신고해야 해요.', sep:false },
+  { id:'acq_tax_real', trip:'office', grp:'m6', opt:'real', title:'부동산 상속 취득세 신고·납부 · 등기', desc:'취득세는 말일부터 6개월 이내 신고·납부(무신고 가산세 20% + 납부지연). 상속 등기 자체에는 법정 기한이 없지만, 등기 신청 전에는 취득세를 납부해야 해요.', place:'구청 · 등기소', tag:'말일부터 6개월', abroadTag:'말일부터 9개월', tip:'외국에 주소를 둔 상속인이 있으면 취득세 기한도 9개월(지방세법 제20조). 배우자 상속공제를 5억 원 넘게 받으려면 분할·등기 기한(상속세 신고기한 다음 날부터 9개월)도 챙기세요.', sep:false },
+  { id:'acq_tax_car', trip:'car', grp:'m6car', opt:'car', title:'자동차·이륜차 이전등록 또는 폐차', desc:'상속 이전등록은 상속개시일이 속한 달의 말일부터 6개월 이내예요(자동차등록령 제26조). 해외 상속인이 있어도 6개월 그대로예요.', place:'차량등록사업소', tag:'말일부터 6개월', tip:'지연 10일까지 10만 원, 이후 1일 1만 원 가산(최대 50만 원). 폐차는 말소등록도 6개월 이내(제31조)이며, 차량 취득세는 해외 주소 상속인이 있으면 9개월이에요.', sep:false },
+
+  { id:'ansim', trip:'office', grp:'y2', title:'안심상속 원스톱 서비스 신청', desc:'금융·부동산·자동차·세금·연금·4대보험·공제회 등 20종 통합 조회. 2026년 12월 30일부터 신청기한이 사망일이 속한 달의 말일부터 2년으로 늘어나요(그 전 1년).', place:'정부24 · 주민센터', tag:'말일부터 2년', tip:'사망신고할 때(또는 이후) 직접 신청하세요. 2026.12.30부터 4순위(4촌 이내 방계) 상속인까지 신청 가능하고, 결과는 기관별로 최대 20일 걸려요. 2026.12.30 전에 1년 기한이 지난 건은 접수처에 적용 여부를 확인하세요. 기한이 지나면 금감원 상속인 금융거래조회 등 기관별로 따로 신청해야 해요.', sep:false },
+  { id:'ins_claim', trip:'home', grp:'y3', title:'생명·상해보험 사망보험금 청구', desc:'안심상속 조회에 보험계약이 잡혀도 사망보험금은 수익자가 보험사에 따로 청구해야 해요. ‘내보험 찾아줌’에서 숨은 보험금도 확인하세요.', place:'각 보험사', tag:'소멸시효 3년', tip:'보험금청구권은 3년간 행사하지 않으면 소멸해요(상법 제662조). 보험사고가 발생한 때부터 진행돼요.', sep:false },
+  { id:'pension', trip:'home', grp:'y5', title:'국민연금 유족연금 / 사망일시금·반환일시금 청구', desc:'유족연금이 안 되면 반환일시금·사망일시금 대상일 수 있어요. 국민연금공단 1355에서 수급 조건을 조회하세요.', place:'국민연금공단(1355)', tag:'소멸시효 5년', tip:'연금급여 수급권은 5년간 행사하지 않으면 소멸해요(국민연금법 제115조). 공무원·사학·군인연금 가입자는 각 공단(1588-4321 · 1588-4110 · 1577-9090)에 따로 문의하세요.', sep:false }
+];
+
+const GROUPS = [
+  { id:'m1', title:'1개월 안에 (가장 급한 일)', short:'1개월 안에 (사망신고 등)', kind:'addMonths', val:1, urgent:true, fromKnown:true },
+  { id:'m3', title:'3개월 안에 (빚·상속 결정)', short:'3개월 안에 (상속포기·한정승인)', kind:'addMonths', val:3, urgent:true, fromKnown:true },
+  { id:'m6', title:'6개월 안에 (상속세·부동산 취득세)', short:'6개월 안에 (상속세·취득세)', kind:'endMonthPlus', val:6, urgent:false, abroad9:true },
+  { id:'m6car', title:'6개월 안에 (차량 명의 정리)', short:'6개월 안에 (차량 이전등록)', kind:'endMonthPlus', val:6, urgent:false },
+  { id:'y2', title:'2년 안에 (안심상속 신청 마감)', short:'2년 안에 (안심상속)', kind:'endMonthPlus', val:24, urgent:false },
+  { id:'y3', title:'3년 안에 (보험금 청구 시효)', short:'3년 안에 (보험금)', kind:'addYears', val:3, urgent:false },
+  { id:'y5', title:'5년 안에 (국민연금 청구 시효)', short:'5년 안에 (국민연금)', kind:'addYears', val:5, urgent:false },
+  { id:'custom', title:'우리 집 직접 추가한 일', short:'직접 추가한 일', kind:'none', val:0, urgent:false }
+];
+
+const TRIPS = [
+  { id:'office', icon:'🏛️', title:'주민센터·구청 한 번에', hint:'사망신고 접수할 때 안심상속을 같이 신청할 수 있어요. 장제급여(생계·의료·주거급여 수급자)도 주민센터에서 신청해요.' },
+  { id:'bank', icon:'🏦', title:'은행·금융감독원 방문', hint:'상속인 금융거래조회는 방문 접수만 돼요(온라인·우편 불가). 결과는 접수일부터 3개월간 금감원 파인에서 확인하고, 예금 인출·계좌 해지는 은행 창구에서 해요.' },
+  { id:'telco', icon:'📵', title:'통신사 지점 방문', hint:'가족 방문이 원칙이에요. 사진·연락처 백업과 카카오 제출용 증빙 서류 발급을 먼저 하고, 해지는 마지막에 하세요.' },
+  { id:'court', icon:'⚖️', title:'가정법원 방문·우편', hint:'상속포기·한정승인은 안 날부터 3개월 안에. 관할은 고인의 주민등록상 최후 주소지를 관할하는 가정법원이에요.' },
+  { id:'car', icon:'🚗', title:'차량등록사업소 방문', hint:'이전등록과 폐차(말소등록) 모두 상속개시일이 속한 달의 말일부터 6개월이에요.' },
+  { id:'home', icon:'📱', title:'집에서 전화·온라인으로', hint:'전화·온라인으로 끝나는 일이 많아요. 날짜를 나눠 하루에 몇 개만 해도 괜찮아요.' },
+  { id:'custom', icon:'📝', title:'우리 집 직접 추가', hint:'직접 추가한 할 일이에요.' }
+];
+
+const OPT_DEFAULTS = { real:true, rent:false, car:true, biz:false, debt:true, abroad:false };
+
+function getOpt(key){
+  if(key==='abroad') return localStorage.getItem('ad_abroad') === '1';
+  const v = localStorage.getItem('ad_opt_'+key);
+  if(v === null) return !!OPT_DEFAULTS[key];
+  return v === '1';
+}
+function setOpt(key, val){
+  if(key==='abroad'){
+    if(val) localStorage.setItem('ad_abroad', '1');
+    else localStorage.removeItem('ad_abroad');
+    return;
+  }
+  localStorage.setItem('ad_opt_'+key, val ? '1' : '0');
+}
+
+function getCustomItems(){
+  try{ const v = JSON.parse(localStorage.getItem('ad_custom')||'[]'); return Array.isArray(v)?v:[]; }catch(e){ return []; }
+}
+function setCustomItems(arr){ localStorage.setItem('ad_custom', JSON.stringify(arr)); }
+
+function activeItems(){
+  const base = ITEMS.filter(it => !it.opt || getOpt(it.opt));
+  const custom = getCustomItems().map(c => ({
+    id:'c_'+c.id, customId:c.id, trip:'custom', grp:'custom', title:c.title,
+    desc:'가족이 직접 추가한 항목이에요.', place:'우리 집 메모', tag:'직접 추가', sep:false
+  }));
+  return base.concat(custom);
+}
+
+function pad(n){ return String(n).padStart(2,'0'); }
+function fmtDate(d){ return d.getFullYear()+'.'+pad(d.getMonth()+1)+'.'+pad(d.getDate()); }
+function daysInMonth(y, mZero){ return new Date(y, mZero + 1, 0).getDate(); }
+function addMonthsClamped(y, mOne, d, months){
+  const total = (mOne - 1) + months;
+  const ny = y + Math.floor(total / 12);
+  const nm = ((total % 12) + 12) % 12;
+  const nd = Math.min(d, daysInMonth(ny, nm));
+  return new Date(ny, nm, nd);
+}
+function endOfMonthPlus(y, mOne, months){
+  const total = (mOne - 1) + months;
+  const ny = y + Math.floor(total / 12);
+  const nm = ((total % 12) + 12) % 12;
+  return new Date(ny, nm + 1, 0);
+}
+function parseDateStr(s){
+  if(!s || !/^\d{4}-\d{2}-\d{2}$/.test(s)) return null;
+  const parts = s.split('-').map(Number);
+  const y = parts[0], m = parts[1], d = parts[2];
+  if(!y || m < 1 || m > 12 || d < 1 || d > daysInMonth(y, m - 1)) return null;
+  return { y, m, d };
+}
+function validDateStr(s){ return parseDateStr(s) ? s : ''; }
+function getKnownDate(){
+  const known = validDateStr(localStorage.getItem('ad_known') || '');
+  if(!known) return '';
+  const death = validDateStr(localStorage.getItem('ad_date') || '');
+  if(death && known < death) return '';
+  return known;
+}
+function calcTarget(g, dateStr, isAbroad, knownStr){
+  if(g.kind==='none') return null;
+  const src = (g.fromKnown && knownStr) ? knownStr : dateStr;
+  const p = parseDateStr(src);
+  if(!p) return null;
+  if(g.abroad9 && isAbroad) return endOfMonthPlus(p.y, p.m, 9);
+  if(g.kind==='addMonths') return addMonthsClamped(p.y, p.m, p.d, g.val);
+  if(g.kind==='endMonthPlus') return endOfMonthPlus(p.y, p.m, g.val);
+  return addMonthsClamped(p.y, p.m, p.d, g.val * 12);
+}
+function ddayOf(target){
+  const today = new Date(); today.setHours(0,0,0,0);
+  const diff = Math.round((target - today) / 86400000);
+  return { diff, label: diff > 0 ? 'D-'+diff : (diff === 0 ? 'D-Day' : 'D+'+Math.abs(diff)+' 지남') };
+}
+function groupTitle(g, isAbroad){
+  if(g.id==='m6' && isAbroad) return '9개월 안에 (해외 주소 상속인: 상속세·부동산 취득세)';
+  return g.title;
+}
+function groupShort(g, isAbroad){
+  if(g.id==='m6' && isAbroad) return '9개월 안에 (상속세·부동산 취득세)';
+  return g.short || g.title;
+}
+function dueText(g, dateStr, isAbroad, knownStr){
+  if(g.kind==='none') return '언제든 편하게';
+  const target = calcTarget(g, dateStr, isAbroad, knownStr);
+  if(!target) return '날짜 선택 시 계산';
+  let extra = '';
+  if(g.fromKnown && knownStr) extra = ' · 안 날 기준';
+  if(g.abroad9 && isAbroad) extra = ' · 해외 9개월';
+  if(g.id==='y2') extra = ' · 12.30부터 2년';
+  return fmtDate(target)+' 마감 ('+ddayOf(target).label+')'+extra;
+}
+
+function getMembers(){
+  try{ const v = JSON.parse(localStorage.getItem('ad_members')||'[]'); return Array.isArray(v)?v:[]; }catch(e){ return []; }
+}
+function setMembers(arr){ localStorage.setItem('ad_members', JSON.stringify(arr)); }
+function escapeHtml(s){
+  return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function updateDateLabel(val){
+  const btn = document.getElementById('dateBtn');
+  const lbl = document.getElementById('dateLabel');
+  const p = parseDateStr(val);
+  if(!p){
+    lbl.textContent = '날짜 선택하기';
+    btn.classList.add('empty');
+    return;
+  }
+  const dt = new Date(p.y, p.m-1, p.d);
+  const wd = ['일','월','화','수','목','금','토'][dt.getDay()];
+  lbl.textContent = `${p.y}년 ${p.m}월 ${p.d}일 (${wd})`;
+  btn.classList.remove('empty');
+}
+
+function updateKnownLabel(val){
+  const btn = document.getElementById('knownBtn');
+  const lbl = document.getElementById('knownLabel');
+  const clearBtn = document.getElementById('clearKnownBtn');
+  const p = parseDateStr(val);
+  if(clearBtn) clearBtn.style.display = p ? 'inline-flex' : 'none';
+  if(!p){
+    lbl.textContent = '사망일과 같이 계산';
+    btn.classList.add('empty');
+    return;
+  }
+  const dt = new Date(p.y, p.m-1, p.d);
+  const wd = ['일','월','화','수','목','금','토'][dt.getDay()];
+  lbl.textContent = `${p.y}년 ${p.m}월 ${p.d}일 (${wd})`;
+  btn.classList.remove('empty');
+}
+
+let filter = 'all';
+let view = 'due';
+try{ if(sessionStorage.getItem('ad_view')==='trip') view = 'trip'; }catch(e){}
+
+function renderOptChips(){
+  document.querySelectorAll('#optChips .opt-chip').forEach(btn => {
+    btn.classList.toggle('on', getOpt(btn.dataset.opt));
+  });
+}
+
+function renderMembers(){
+  const members = getMembers();
+  const root = document.getElementById('memberList');
+  root.innerHTML = members.map((name, idx) =>
+    `<span class="fam-chip">${escapeHtml(name)}<button type="button" data-del="${idx}" aria-label="${escapeHtml(name)} 삭제">×</button></span>`
+  ).join('');
+  root.querySelectorAll('button[data-del]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const m = getMembers(); m.splice(Number(btn.dataset.del), 1); setMembers(m);
+      renderMembers(); renderList();
+    });
+  });
+}
+
+function renderList(){
+  const dateStr = validDateStr(localStorage.getItem('ad_date') || '');
+  const knownStr = getKnownDate();
+  const isAbroad = getOpt('abroad');
+  const members = getMembers();
+  const all = activeItems();
+  const root = document.getElementById('listRoot');
+  document.getElementById('abroadHint').classList.toggle('on', isAbroad);
+  let doneCount = 0;
+  let sepCount = 0;
+  let nextLabel = '날짜 미선택';
+  all.forEach(it => {
+    if(localStorage.getItem('ad_done_'+it.id)==='1') doneCount++;
+    if(it.sep) sepCount++;
+  });
+  if(dateStr || knownStr){
+    let best = null;
+    GROUPS.forEach(g => {
+      if(g.kind==='none') return;
+      const hasTodo = all.some(it => it.grp===g.id && localStorage.getItem('ad_done_'+it.id)!=='1');
+      if(!hasTodo) return;
+      const t = calcTarget(g, dateStr, isAbroad, knownStr);
+      if(t && (!best || t < best)) best = t;
+    });
+    nextLabel = best ? ddayOf(best).label : '모두 완료';
+  }
+  const todoCount = all.length - doneCount;
+  const pct = all.length ? Math.round(doneCount / all.length * 100) : 0;
+  document.getElementById('statDone').textContent = `${doneCount} / ${all.length}`;
+  document.getElementById('statNext').textContent = nextLabel;
+  document.getElementById('statSep').textContent = `${sepCount}건`;
+  document.getElementById('progText').textContent = `진행률 ${pct}%`;
+  document.getElementById('progCount').textContent = `${doneCount} / ${all.length} 완료`;
+  document.getElementById('progBar').style.width = pct + '%';
+  document.getElementById('tabAll').textContent = `전체 (${all.length})`;
+  document.getElementById('tabTodo').textContent = `남은 일 (${todoCount})`;
+  document.getElementById('tabSep').textContent = `안심상속 제외 (${sepCount})`;
+
+  let nextHtml = '';
+  if(filter !== 'sep'){
+    const isItemDone = it => localStorage.getItem('ad_done_'+it.id)==='1';
+    let pickGroup = null;
+    if(dateStr || knownStr){
+      let best = null;
+      GROUPS.forEach(g => {
+        if(g.kind==='none') return;
+        const hasTodo = all.some(it => it.grp===g.id && !isItemDone(it));
+        if(!hasTodo) return;
+        const t = calcTarget(g, dateStr, isAbroad, knownStr);
+        if(t && (!best || t < best)){ best = t; pickGroup = g; }
+      });
+    }
+    if(!pickGroup) pickGroup = GROUPS.find(g => all.some(it => it.grp===g.id && !isItemDone(it)));
+    const pick = pickGroup ? all.find(it => it.grp===pickGroup.id && !isItemDone(it)) : null;
+    if(pick){
+      const pt = pickGroup.kind==='none' ? null : calcTarget(pickGroup, dateStr, isAbroad, knownStr);
+      const meta = [];
+      if(pt) meta.push(fmtDate(pt)+' 마감 ('+ddayOf(pt).label+')'+(pickGroup.fromKnown && knownStr ? ' · 안 날 기준' : ''));
+      else if(pickGroup.kind!=='none') meta.push('날짜를 넣으면 기한을 계산해요');
+      meta.push(pick.place);
+      nextHtml = `<div class="next-card">
+        <span class="next-kicker">지금은 이것부터</span>
+        <div class="next-title">${escapeHtml(pick.title)}</div>
+        <div class="next-meta">${escapeHtml(meta.join(' · '))}</div>
+        <button type="button" class="next-go" data-goto="${escapeHtml(pick.id)}">이 항목으로 가기 ↓</button>
+        <div class="pace">한 번에 다 하지 않아도 돼요. 이 하나만 하셔도 충분해요.</div>
+      </div>`;
+    }
+  }
+
+  const isDone = it => localStorage.getItem('ad_done_'+it.id)==='1';
+  const passFilter = it => {
+    if(filter==='todo' && isDone(it)) return false;
+    if(filter==='sep' && !it.sep) return false;
+    return true;
+  };
+  const groupOf = it => GROUPS.find(g => g.id === it.grp) || GROUPS[GROUPS.length-1];
+  const grpOrder = id => { const i = GROUPS.findIndex(g => g.id === id); return i < 0 ? 99 : i; };
+  const itemHtml = (it, withDuePill) => {
+    const done = isDone(it);
+    const who = localStorage.getItem('ad_who_'+it.id) || '';
+    const opts = ['<option value="">담당 미정</option>'].concat(
+      members.map(m => `<option value="${escapeHtml(m)}" ${who===m?'selected':''}>${escapeHtml(m)}</option>`)
+    ).join('');
+    const tagText = (isAbroad && it.abroadTag) ? it.abroadTag : it.tag;
+    const delBtn = it.customId ? `<button type="button" class="del-custom" data-del-custom="${escapeHtml(it.customId)}">삭제</button>` : '';
+    let secondPill = `<span class="pill ${it.sep?'sep':''}">${escapeHtml(tagText)}</span>`;
+    if(withDuePill){
+      const g = groupOf(it);
+      const t = g.kind==='none' ? null : calcTarget(g, dateStr, isAbroad, knownStr);
+      if(t){
+        const dd = ddayOf(t).diff;
+        const pc = dd < 0 ? 'over' : (dd <= 30 ? 'urgent' : '');
+        secondPill = `<span class="pill due-pill ${pc}">${escapeHtml(fmtDate(t).slice(5) + ' 마감 · ' + ddayOf(t).label)}</span>`;
+      }
+    }
+    return `
+        <div class="item ${done?'done':''}" data-id="${escapeHtml(it.id)}">
+          <div class="item-top">
+            <div class="chk" aria-hidden="true">✓</div>
+            <div class="item-body">
+              <div class="item-t">${escapeHtml(it.title)}</div>
+              <div class="item-d">${escapeHtml(it.desc)}</div>
+              ${it.tip ? `<div class="item-tip">💡 ${escapeHtml(it.tip)}</div>` : ''}
+              <div class="item-meta">
+                <span class="pill">${escapeHtml(it.place)}</span>
+                ${secondPill}
+              </div>
+            </div>
+            ${who ? `<span class="done-who">${escapeHtml(who)}</span>` : ''}
+          </div>
+          <div class="row assign-row" style="margin-top:8px;justify-content:flex-end">
+            ${delBtn}
+            <div class="assign">
+              <select data-who="${escapeHtml(it.id)}" aria-label="담당자">${opts}</select>
+            </div>
+          </div>
+        </div>`;
+  };
+
+  let html = '';
+  if(view === 'trip'){
+    TRIPS.forEach(tr => {
+      const sub = all.filter(it => (it.trip || 'home') === tr.id && passFilter(it))
+        .sort((a, b) => grpOrder(a.grp) - grpOrder(b.grp));
+      if(!sub.length) return;
+      let nearest = null;
+      sub.forEach(it => {
+        const g = groupOf(it);
+        if(g.kind === 'none') return;
+        const t = calcTarget(g, dateStr, isAbroad, knownStr);
+        if(t && (!nearest || t < nearest)) nearest = t;
+      });
+      let cls = '';
+      let txt = `${sub.length}건`;
+      if(nearest){
+        const dd = ddayOf(nearest).diff;
+        cls = dd < 0 ? 'over' : (dd <= 30 ? 'urgent' : '');
+        txt += ` · 가장 빠른 마감 ${ddayOf(nearest).label}`;
+      }
+      html += `<div class="group-h"><h2>${tr.icon} ${escapeHtml(tr.title)}</h2><span class="due trip-count ${cls}">${escapeHtml(txt)}</span></div><p class="trip-hint">${escapeHtml(tr.hint)}</p>`;
+      sub.forEach(it => { html += itemHtml(it, true); });
+    });
+  } else {
+    GROUPS.forEach(g => {
+      const sub = all.filter(it => it.grp === g.id && passFilter(it));
+      if(!sub.length) return;
+      const gTarget = calcTarget(g, dateStr, isAbroad, knownStr);
+      let dueCls = g.urgent ? 'urgent' : '';
+      if(gTarget){ const dd = ddayOf(gTarget).diff; if(dd < 0) dueCls = 'over'; else if(dd <= 30) dueCls = 'urgent'; }
+      html += `<div class="group-h"><h2>${groupTitle(g, isAbroad)}</h2><span class="due ${dueCls}">${dueText(g, dateStr, isAbroad, knownStr)}</span></div>`;
+      sub.forEach(it => { html += itemHtml(it, false); });
+    });
+  }
+  root.innerHTML = nextHtml + (html || '<div class="card" style="text-align:center;color:var(--muted);font-size:14px">조건에 맞는 항목이 없어요.</div>');
+
+  root.querySelectorAll('button[data-goto]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const el = root.querySelector('.item[data-id="'+btn.dataset.goto+'"]');
+      if(el) el.scrollIntoView({behavior:'smooth', block:'center'});
+    });
+  });
+  root.querySelectorAll('.item-top').forEach(el => {
+    el.addEventListener('click', () => {
+      const id = el.closest('.item').dataset.id;
+      const cur = localStorage.getItem('ad_done_'+id)==='1';
+      if(cur) localStorage.removeItem('ad_done_'+id);
+      else localStorage.setItem('ad_done_'+id, '1');
+      renderList();
+    });
+  });
+  root.querySelectorAll('select[data-who]').forEach(sel => {
+    sel.addEventListener('change', () => {
+      const id = sel.dataset.who;
+      if(sel.value) localStorage.setItem('ad_who_'+id, sel.value);
+      else localStorage.removeItem('ad_who_'+id);
+      renderList();
+    });
+  });
+  root.querySelectorAll('button[data-del-custom]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const cid = btn.dataset.delCustom;
+      const next = getCustomItems().filter(c => c.id !== cid);
+      setCustomItems(next);
+      localStorage.removeItem('ad_done_c_'+cid);
+      localStorage.removeItem('ad_who_c_'+cid);
+      renderList();
+    });
+  });
+}
+
+function showToast(msg){
+  const t = document.getElementById('toast');
+  t.textContent = msg;
+  t.classList.add('on');
+  clearTimeout(window.__tt);
+  window.__tt = setTimeout(() => t.classList.remove('on'), 2200);
+}
+
+document.querySelectorAll('#optChips .opt-chip').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const k = btn.dataset.opt;
+    setOpt(k, !getOpt(k));
+    renderOptChips();
+    renderList();
+  });
+});
+
+document.getElementById('copyBtn').addEventListener('click', () => {
+  const box = document.getElementById('summaryBox');
+  const ta = document.getElementById('summaryText');
+  if(box.classList.contains('on')){
+    box.classList.remove('on');
+    return;
+  }
+  const all = activeItems();
+  const rawDate = validDateStr(localStorage.getItem('ad_date') || '');
+  const knownStr = getKnownDate();
+  const dateStr = rawDate || '미선택';
+  const isAbroad = getOpt('abroad');
+  const done = all.filter(it => localStorage.getItem('ad_done_'+it.id)==='1');
+  const todo = all.filter(it => localStorage.getItem('ad_done_'+it.id)!=='1');
+  let lines = [`[사후 행정 정리 현황]`, `기준일: ${dateStr}${knownStr?' (안 날 '+knownStr+' 기준)':''}${isAbroad?' (해외 주소 상속인 포함)':''}`, `완료: ${done.length} / ${all.length}`, ''];
+  if(rawDate || knownStr){
+    const dl = [];
+    GROUPS.forEach(g => {
+      if(g.kind==='none') return;
+      const hasTodo = todo.some(it => it.grp===g.id);
+      if(!hasTodo) return;
+      const t = calcTarget(g, rawDate, isAbroad, knownStr);
+      if(t) dl.push(`${groupShort(g, isAbroad)}${(g.fromKnown && knownStr)?' [안 날 기준]':''}: ${fmtDate(t)} (${ddayOf(t).label})`);
+    });
+    if(dl.length){
+      lines.push('주요 법정 기한:', ...dl.map(x => `- ${x}`), '');
+    }
+  }
+  if(todo.length){
+    if(lines[lines.length-1] !== '') lines.push('');
+    lines.push('남은 항목:');
+    todo.forEach(it => {
+      const who = localStorage.getItem('ad_who_'+it.id);
+      lines.push(`- ${it.title}${who?` (${who})`:''}`);
+    });
+  }
+  if(done.length){
+    if(lines[lines.length-1] !== '') lines.push('');
+    lines.push('완료한 항목:');
+    done.forEach(it => {
+      const who = localStorage.getItem('ad_who_'+it.id);
+      lines.push(`- ✓ ${it.title}${who?` (${who})`:''}`);
+    });
+  }
+  lines.push('', '※ 일반 정보 참고용 · 개별 사안은 주민센터·세무서·가정법원 확인');
+  ta.value = lines.join('\n');
+  box.classList.add('on');
+  ta.focus();
+  ta.select();
+});
+
+document.getElementById('printBtn').addEventListener('click', () => {
+  window.print();
+});
+
+const dateEl = document.getElementById('deathDate');
+dateEl.value = validDateStr(localStorage.getItem('ad_date') || '');
+updateDateLabel(dateEl.value);
+dateEl.addEventListener('change', () => {
+  if(dateEl.value && parseDateStr(dateEl.value)) localStorage.setItem('ad_date', dateEl.value);
+  else localStorage.removeItem('ad_date');
+  updateDateLabel(dateEl.value);
+  renderList();
+});
+
+const knownEl = document.getElementById('knownDate');
+knownEl.value = validDateStr(localStorage.getItem('ad_known') || '');
+updateKnownLabel(knownEl.value);
+knownEl.addEventListener('change', () => {
+  if(knownEl.value && parseDateStr(knownEl.value)) localStorage.setItem('ad_known', knownEl.value);
+  else localStorage.removeItem('ad_known');
+  updateKnownLabel(knownEl.value);
+  renderList();
+});
+document.getElementById('clearKnownBtn').addEventListener('click', () => {
+  localStorage.removeItem('ad_known');
+  knownEl.value = '';
+  updateKnownLabel('');
+  renderList();
+});
+
+document.getElementById('addMemberBtn').addEventListener('click', () => {
+  const inp = document.getElementById('memberInput');
+  const val = inp.value.trim();
+  if(!val) return;
+  const m = getMembers();
+  if(!m.includes(val)){ m.push(val); setMembers(m); }
+  inp.value = '';
+  renderMembers(); renderList();
+});
+document.getElementById('memberInput').addEventListener('keydown', e => {
+  if(e.key==='Enter'){ e.preventDefault(); document.getElementById('addMemberBtn').click(); }
+});
+
+document.getElementById('addCustomBtn').addEventListener('click', () => {
+  const inp = document.getElementById('customInput');
+  const val = inp.value.trim();
+  if(!val) return;
+  const arr = getCustomItems();
+  arr.push({ id: String(Date.now()), title: val });
+  setCustomItems(arr);
+  inp.value = '';
+  renderList();
+  showToast('할 일을 추가했어요!');
+});
+document.getElementById('customInput').addEventListener('keydown', e => {
+  if(e.key==='Enter'){ e.preventDefault(); document.getElementById('addCustomBtn').click(); }
+});
+
+document.querySelectorAll('.tab').forEach(t => {
+  t.addEventListener('click', () => {
+    document.querySelectorAll('.tab').forEach(x => x.classList.remove('on'));
+    t.classList.add('on');
+    filter = t.dataset.f;
+    renderList();
+  });
+});
+
+function setView(v){
+  view = v === 'trip' ? 'trip' : 'due';
+  try{ sessionStorage.setItem('ad_view', view); }catch(e){}
+  const vd = document.getElementById('viewDue'), vt = document.getElementById('viewTrip');
+  vd.classList.toggle('on', view === 'due');
+  vt.classList.toggle('on', view === 'trip');
+  vd.setAttribute('aria-pressed', view === 'due' ? 'true' : 'false');
+  vt.setAttribute('aria-pressed', view === 'trip' ? 'true' : 'false');
+  renderList();
+}
+document.getElementById('viewDue').addEventListener('click', () => setView('due'));
+document.getElementById('viewTrip').addEventListener('click', () => setView('trip'));
+
+document.getElementById('printMemoBtn').addEventListener('click', () => {
+  document.getElementById('safeFold').open = true;
+  document.body.classList.add('printing-memo');
+  window.print();
+  setTimeout(() => document.body.classList.remove('printing-memo'), 1500);
+});
+window.addEventListener('afterprint', () => document.body.classList.remove('printing-memo'));
+
+document.getElementById('resetBtn').addEventListener('click', () => {
+  localStorage.removeItem('ad_date');
+  localStorage.removeItem('ad_known');
+  localStorage.removeItem('ad_abroad');
+  localStorage.removeItem('ad_members');
+  ['real','rent','car','biz','debt'].forEach(k => localStorage.removeItem('ad_opt_'+k));
+  const cust = getCustomItems();
+  cust.forEach(c => {
+    localStorage.removeItem('ad_done_c_'+c.id);
+    localStorage.removeItem('ad_who_c_'+c.id);
+  });
+  localStorage.removeItem('ad_custom');
+  ITEMS.forEach(it => {
+    localStorage.removeItem('ad_done_'+it.id);
+    localStorage.removeItem('ad_who_'+it.id);
+  });
+  dateEl.value = '';
+  updateDateLabel('');
+  knownEl.value = '';
+  updateKnownLabel('');
+  renderOptChips();
+  renderMembers();
+  renderList();
+  showToast('초기화했어요.');
+});
+
+renderOptChips();
+renderMembers();
+setView(view);
+</script>
+</body>
+</html>
