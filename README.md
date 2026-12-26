@@ -2,7 +2,7 @@
 
 부모님·배우자·가족이 세상을 떠난 뒤 놓치기 쉬운 행정 절차를 한 화면에서 정리해 주는 무료 체크리스트입니다.
 
-**사이트:** https://7development411-cmd.github.io/after-death-guide/
+**사이트:** https://after-death-guide.pages.dev/
 
 ## 할 수 있는 것
 
