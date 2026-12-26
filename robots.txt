@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://7development411-cmd.github.io/after-death-guide/sitemap.xml
+Sitemap: https://after-death-guide.pages.dev/sitemap.xml
